@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "pvppractice",
+  "version": "1.0.0",
+  "name": "PvP Practice",
+  "environment": "*",
+  "entrypoints": { "main": ["com.pvppractice.PvpPractice"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
